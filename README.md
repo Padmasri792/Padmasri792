@@ -1,30 +1,32 @@
 <!-- Readme Typing SVG -->
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3500&pause=800&color=00BFFF&center=true&vCenter=true&width=600&height=100&lines=Hi+there+%F0%9F%91%8B%2C+I%27m+Padma+Sri;Legal+AI+%26+Automation+Engineer;Building+the+future+of+legal+tech)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3500&pause=800&color=00BFFF&center=true&vCenter=true&width=600&height=100&lines=Hi+there+%F0%9F%91%8B%2C+I%27m+Padma+Sri;Data+Analyst+Student+%40+Teesside+Uni;Legal+Tech+%26+AI+Automation+Enthusiast)
 
 ---
 
 ## About Me
 
-**Legal professional + AI automation builder + entrepreneur**
+**Data Analyst student | Legal Tech enthusiast | AI automation builder**
 
-I combine deep expertise in UK law with hands-on skills in AI-powered business automation. Currently building LEXSK Legal Limited (paralegal startup) and ADnexAI (legal automation solutions).
+I'm a Data Analyst student at Teesside University with a passion for building intelligent solutions that bridge technology and real-world problems. I'm actively looking for independent projects to collaborate on and grow my skills.
 
 - **Location**: Northwest England, UK
-- **Education**: LLM (UK), Exploring PhD in Technology Law / Cybersecurity
-- **Qualifications**: BCI (Bar Council of India)
-- **Mission**: Bridging legal expertise with intelligent automation
+- **Education**: Data Analyst (Teesside University), LLM (UK)
+- **Interests**: Legal tech, AI automation, data analysis
+- **Looking for**: Independent projects, collaborations, freelance work
 
 ---
 
 ## Tech Stack
 
-**&nbsp; Languages**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white&labelColor=323330)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=323330)
+**&nbsp; Data & Analysis**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=323330)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=323330)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white&labelColor=323330)
 
 **&nbsp; Web & Automation**
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=323330)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=323330)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=323330)
 ![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white&labelColor=323330)
 
 **&nbsp; Tools & Platforms**
@@ -38,29 +40,37 @@ I combine deep expertise in UK law with hands-on skills in AI-powered business a
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| &#128202; **Case Intake Dashboard** | AI-powered legal case intake and triage system | Java, OpenAI, n8n |
-| &#9878; **Legal AI Assistant** | Intelligent legal research and document assistant | JS, OpenAI, API integrations |
-| &#128241; **Workflow Automation Showcase** | Multi-step API automation with WhatsApp, Sheets & AI | n8n, REST APIs, JSON |
+| &#128200; **Case Intake Dashboard** | AI-powered legal case intake and triage system | React, Node.js, OpenAI, PostgreSQL |
+| &#9878; **Legal AI Assistant** | Intelligent legal research and document assistant | Node.js, OpenAI, API integrations |
+| &#128250; **Workflow Automation Showcase** | Multi-step API automation with WhatsApp, Sheets & AI | n8n, REST APIs, JSON |
 | &#128650; **Portfolio Website** | Personal developer portfolio with project showcase | HTML, CSS, JavaScript |
 
 ---
 
 ## What I Build
 
+- **Data Analysis** - Cleaning, processing, and visualizing data for insights
 - **AI Legal Automation** - Automating legal workflows with AI integration
 - **Business Process Automation** - Connecting apps, APIs, and services seamlessly
-- **University/College Projects** - Refining core programming foundations
-- **Legal Tech Tools** - Practical solutions for legal professionals
+- **Student Projects** - Academic work showcasing analytical and programming skills
 
 ---
 
-## Work & Ventures
+## Education
 
-| Role | Organization |
+| Degree | Institution |
 |---|---|
-| **Founder** | LEXSK Legal Limited - Paralegal Services |
-| **Founder** | ADnexAI - Legal Automation Solutions |
-| **Researcher** | Technology Law / Cybersecurity |
+| **Data Analyst** | Teesside University |
+| **LLM** | UK University |
+
+---
+
+## Looking For
+
+- Independent projects and collaborations
+- Freelance data analysis work
+- Legal tech internships
+- Open-source contributions
 
 ---
 
@@ -83,14 +93,13 @@ I combine deep expertise in UK law with hands-on skills in AI-powered business a
 &#128279; **LinkedIn**: [linkedin.com/in/padmasri](https://linkedin.com/in/padmasri)  
 &#128640; **Portfolio**: [Coming Soon]  
 &#128221; **Resume**: [Available on Request]  
-&#127760; **Website**: [Coming Soon]
 
 ---
 
-> &#128161; *"The intersection of law and technology is where the future is being written."*
+> &#128161; *'Technology is a powerful tool to solve real problems.'*
 
 ---
 
-<p align="center">
-  Made with &#128153; by Padma Sri | &copy; 2026 All Rights Reserved
+<p align='center'>
+  Made with &#128153; by Padma Sri | &#169; 2026
 </p>
